@@ -18,3 +18,5 @@ If the Company determines that disclosure is reasonable and necessary in order t
 VI. Changes in the Privacy Policy
 If we decide to change our privacy policy, we will publish these changes in this policy, on our website, and where we think appropriate, so that you can understand how we collect and use your personal information, who can access it, and under what circumstances we will disclose it.
 We reserve the right to amend this policy at any time, so please check it regularly. If any major changes are made to this policy, we will inform you by way of website notification.
+VII. Privacy issues
+If you have any questions or concerns about our privacy policy or data processing, please contact us at 1816616256@qq.com.
